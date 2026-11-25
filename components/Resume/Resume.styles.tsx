@@ -24,7 +24,7 @@ export const ResumeWrapper = styled.div`
 
   @media ${({ theme }) => theme.media.tablet} {
     flex-direction: column;
-    padding: 0;
+    padding: 2rem 0;
   }
 `;
 
@@ -43,6 +43,7 @@ export const LeftColumn = styled.aside`
   @media ${({ theme }) => theme.media.tablet} {
     width: 100%;
     padding: 0;
+    order: 2;
   }
 `;
 
@@ -90,6 +91,11 @@ export const Title = styled.h2`
   font-size: 2rem;
   letter-spacing: -1px;
   line-height: 1;
+
+  @media ${({ theme }) => theme.media.tablet} {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
 `;
 
 export const Summary = styled.summary`
@@ -98,7 +104,8 @@ export const Summary = styled.summary`
 
 export const SocialLinksWrapper = styled.div`
   display: flex;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
   margin-top: 1rem;
 
   @media ${({ theme }) => theme.media.tablet} {
@@ -110,12 +117,19 @@ export const SocialMediaLink = styled.a`
   display: flex;
   align-items: center;
   cursor: pointer;
+  white-space: nowrap;
   color: #000;
 
   .social-media-icon {
     color: ${({ theme }) => theme.portfolio.resumeColors.accentColor};
     margin-right: 0.25rem;
     font-size: 1.25rem;
+  }
+
+  img.social-media-icon {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
   }
 `;
 
@@ -130,7 +144,13 @@ export const EducationDetails = styled.div`
   h4 {
     display: flex;
     justify-content: space-between;
+    gap: 1rem;
     color: ${({ theme }) => theme.portfolio.resumeColors.accentColor};
+
+    @media ${({ theme }) => theme.media.tablet} {
+      flex-direction: column;
+      gap: 0.25rem;
+    }
   }
 
   span {

@@ -1,278 +1,170 @@
-export const keyTechSkills: { text: string; iconUrl: string }[] = [
-  {
-    text: 'C',
-    iconUrl: '/assets/portfolio/skills/c.svg',
-  },
+const check = '/assets/portfolio/check.svg';
+const skill = (text: string, icon?: string) => ({
+  text,
+  iconUrl: icon ? `/assets/portfolio/skills/${icon}` : check,
+});
 
-  {
-    text: 'Java',
-    iconUrl: '/assets/portfolio/skills/java-original.svg',
-  },
-  {
-    text: 'Python',
-    iconUrl: '/assets/portfolio/skills/python-original.svg',
-  },
-  {
-    text: 'Golang',
-    iconUrl: '/assets/portfolio/skills/go-original.svg',
-  },
-  {
-    text: 'HTML',
-    iconUrl: '/assets/portfolio/skills/html5-original.svg',
-  },
-  {
-    text: 'CSS',
-    iconUrl: '/assets/portfolio/skills/css3-original.svg',
-  },
-  {
-    text: 'JavaScript',
-    iconUrl: '/assets/portfolio/skills/javascript-original.svg',
-  },
-  {
-    text: 'PostgreSQL',
-    iconUrl: '/assets/portfolio/skills/postgresql-original.svg',
-  },
-  {
-    text: 'SQL',
-    iconUrl: '/assets/portfolio/skills/mysql-original.svg',
-  },
-  {
-    text: 'Redis',
-    iconUrl: '/assets/portfolio/skills/redis-original.svg',
-  },
-  {
-    text: 'SQLAlchemy',
-    iconUrl: '/assets/portfolio/skills/sqlalchemy-original.svg',
-  },    
-  {
-    text: 'Flask',
-    iconUrl: '/assets/portfolio/skills/flask-original.svg',
-  },  
-  {
-    text: 'FastAPI',
-    iconUrl: '/assets/portfolio/skills/fastapi-original.svg',
-  },
-  {
-    text: 'UVicorn',
-    iconUrl: '/assets/portfolio/skills/uv.svg',
-  },
+export const keyTechSkills: { text: string; iconUrl: string }[] = [
+  skill('Python', 'python-original.svg'),
+  skill('Java', 'java-original.svg'),
+  skill('SQL', 'mysql-original.svg'),
+  skill('FastAPI', 'fastapi-original.svg'),
+  skill('Flask', 'flask-original.svg'),
+  skill('PostgreSQL', 'postgresql-original.svg'),
+  skill('ChromaDB'),
+  skill('REST APIs'),
+  skill('Data Structures & Algorithms'),
+  skill('System Design'),
+];
+
+export const aiSkills: { text: string; iconUrl: string }[] = [
+  skill('Model Context Protocol (MCP)', 'modelcontextprotocol.svg'),
+  skill('LangChain', 'langchain.svg'),
+  skill('LangGraph', 'langchain.svg'),
+  skill('CrewAI', 'crewai.svg'),
+  skill('A2A Protocol'),
+  skill('Multi-Agent Systems'),
+  skill('RAG & Semantic Search'),
+  skill('LLM Fine-tuning (LoRA, QLoRA)'),
+  skill('Context & Harness Engineering'),
+  skill('LLM Evaluation & Benchmarking'),
+  skill('PyTorch', 'pytorch-original.svg'),
+  skill('TensorFlow', 'tensorflow-original.svg'),
+  skill('Transformers', 'huggingface.svg'),
+  skill('Scikit-Learn', 'scikitlearn-original.svg'),
+  skill('NumPy', 'numpy-original.svg'),
+  skill('Pandas', 'pandas-original.svg'),
 ];
 
 export const otherSkills: { text: string; iconUrl: string }[] = [
-  {
-    text: 'NumPy',
-    iconUrl: '/assets/portfolio/skills/numpy-original.svg',
-  },
-  {
-    text: 'Pandas',
-    iconUrl: '/assets/portfolio/skills/pandas-original.svg',
-  },
-    {
-    text: 'Matplotlib',
-    iconUrl: '/assets/portfolio/skills/matplotlib-original.svg',
-  },
-    {
-    text: 'Scikit-Learn',
-    iconUrl: '/assets/portfolio/skills/scikitlearn-original.svg',
-  },
-    {
-    text: 'TensorFlow',
-    iconUrl: '/assets/portfolio/skills/tensorflow-original.svg',
-  },
-    {
-    text: 'PyTorch',
-    iconUrl: '/assets/portfolio/skills/pytorch-original.svg',
-  },
-  {
-    text: 'OpenCV',
-    iconUrl: '/assets/portfolio/skills/opencv-original.svg',
-  },
-
-    {
-    text: 'LangChain',
-    iconUrl: '/assets/portfolio/skills/langchain.svg',
-  },
-  {
-    text: 'CrewAI',
-    iconUrl: '/assets/portfolio/skills/crewai.svg',
-  },
-    {
-    text: 'Model Context Protocol (MCP)',
-    iconUrl: '/assets/portfolio/skills/modelcontextprotocol.svg',
-  },
-    {
-    text: 'Gradio',
-    iconUrl: '/assets/portfolio/skills/gradio.svg',
-  },
-    {
-    text: 'Azure',
-    iconUrl: '/assets/portfolio/skills/azure-original.svg',
-  },
-  {
-    text: 'Git',
-    iconUrl: '/assets/portfolio/skills/git-original.svg',
-  },
-  {
-    text: 'GitHub',
-    iconUrl: '/assets/portfolio/skills/github-original.svg',
-  },
-  {
-    text: 'PyPI',
-    iconUrl: '/assets/portfolio/skills/pypi-original.svg',
-  },
-  {
-    text: 'Bash',
-    iconUrl: '/assets/portfolio/skills/bash-original.svg',
-  },
-  {
-    text: 'Docker',
-    iconUrl: '/assets/portfolio/skills/docker-original.svg',
-  },
-  {
-    text: 'JSON',
-    iconUrl: '/assets/portfolio/skills/json-original.svg',
-  },
-  {
-    text: 'YAML',
-    iconUrl: '/assets/portfolio/skills/yaml-original.svg',
-  },
-  {
-    text: 'Jupyter Notebook',
-    iconUrl: '/assets/portfolio/skills/jupyter-original.svg',
-  },
-  {
-    text: 'Google Colab',
-    iconUrl: '/assets/portfolio/skills/googlecolab-original.svg',
-  },
-  {
-    text: 'VS Code',
-    iconUrl: '/assets/portfolio/skills/vscode-original.svg',
-  },
-  {
-    text: 'Vercel',
-    iconUrl: '/assets/portfolio/skills/vercel.svg',
-  },
-  {
-    text: 'Render',
-    iconUrl: '/assets/portfolio/skills/render.svg',
-  },
-  {
-    text: 'Railway',
-    iconUrl: '/assets/portfolio/skills/railway-original.svg',
-  },
-    {
-    text: 'Supabase',
-    iconUrl: '/assets/portfolio/skills/supabase-original.svg',
-  },
-    {
-    text: 'Hugging Face',
-    iconUrl: '/assets/portfolio/skills/huggingface.svg',
-  },
+  skill('AWS Bedrock AgentCore', 'aws.svg'),
+  skill('Amazon ECR', 'aws.svg'),
+  skill('Azure AI Foundry', 'azure-original.svg'),
+  skill('Modal'),
+  skill('Docker', 'docker-original.svg'),
+  skill('GitHub Actions / CI/CD', 'github-original.svg'),
+  skill('Git', 'git-original.svg'),
+  skill('Hugging Face', 'huggingface.svg'),
+  skill('PyPI', 'pypi-original.svg'),
+  skill('Vercel', 'vercel.svg'),
+  skill('Render', 'render.svg'),
+  skill('Supabase', 'supabase-original.svg'),
 ];
 
-export const professionalExperience: IProfessionalExperience[] = [
+type Item = { text: string; iconUrl: string; url?: string };
+const items = (...texts: string[]): Item[] =>
+  texts.map((text) => ({ text, iconUrl: check }));
+
+export const experience: IProfessionalExperience[] = [
   {
     variant: 'withResponsibilities',
-    company: 'DeepFake Detector',
-    shortSummary:
-      'Developed a state-of-the-art DeepFake detection tool using advanced machine learning models to identify manipulated media content with high accuracy. The project combines computer vision, deep learning, and face detection technologies to combat the spread of synthetic media.',
-    timeFrame: '2024',
+    company: 'AI Engineering Intern',
+    subtitle: 'Wipro Connected Services (formerly Harman DTS)',
+    timeFrame: 'Feb 2026 – Jun 2026',
     responsibilities: [
       {
-        text: 'Built DeepFake detection system achieving high accuracy in identifying manipulated videos and images',
-        iconUrl: '/assets/portfolio/check.svg',
-        url: 'https://deepfakevideodetector.vercel.app/',
+        text: 'Achieved 82% executable-SQL generation (37/45) on the Spider benchmark by building an NL2SQL2NL system on the Model Context Protocol (MCP) with schema-aware prompting, enabling multi-turn plain-English querying of relational databases.',
+        iconUrl: check,
+        url: 'https://nl2sql2nl.vercel.app',
       },
-      {
-        text: 'Implemented MTCNN for robust face detection and extraction from video frames',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Integrated EfficientNetV2 architecture for efficient and accurate classification',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-    ],
-  },
-  {
-    variant: 'withResponsibilities',
-    company: 'Nl2Sql2NL',
-    shortSummary:
-      `Developed an advanced Natural Language to SQL to Natural Language system using Model Context Protocol (MCP). This innovative project bridges the gap between human language and database queries, allowing users to interact with databases using plain English and receive natural language responses.`,
-    timeFrame: '2025',
-    responsibilities: [
-      {
-        text: 'Built NL2SQL system using Model Context Protocol for seamless language-to-database translation',
-        iconUrl: '/assets/portfolio/check.svg',
-        url: 'https://nl2sql2nl.vercel.app/',
-      },
-      {
-        text: 'Implemented advanced NLP models for natural language understanding and query generation',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Integrated MCP framework for improved context understanding and query accuracy',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Developed SQL-to-Natural Language converter for user-friendly database response interpretation',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Created intelligent context management system for handling complex multi-turn conversations',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Optimized model performance for real-time query processing and response generation',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-    ],
-  },
-  {
-    variant: 'withResponsibilities',
-    company: 'Research Paper RAG',
-    shortSummary:
-      'Developed an advanced Retrieval-Augmented Generation (RAG) system for research paper analysis and querying. This innovative project combines large language models with vector databases to enable intelligent document retrieval and question-answering capabilities for academic research papers.',
-    timeFrame: '2025',
-    responsibilities: [
-      {
-        text: 'Built comprehensive RAG pipeline for research paper indexing and intelligent retrieval',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Implemented vector embeddings using state-of-the-art transformer models for semantic search',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Integrated LangChain framework for document processing and chain orchestration',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Developed semantic chunking strategies for optimal document segmentation and retrieval',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Created intelligent question-answering system with citation and source attribution',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
-      {
-        text: 'Optimized retrieval performance using FAISS vector database for fast similarity search',
-        iconUrl: '/assets/portfolio/check.svg',
-      },
+      ...items(
+      'Reduced SQL composition time by 40% and passed 100% of an 8-query business demo suite, delivering the pipeline to non-technical stakeholders with conversational Matplotlib chart generation.',
+      'Deployed team-built agents and MCP servers to AWS Bedrock AgentCore Runtime by containerizing FastAPI services as linux/arm64 Docker images and publishing to Amazon ECR, covering HTTP and MCP runtime protocols.',
+      'Achieved 92% tool–agent alignment accuracy and 35% faster agent development with a Multi-Agent Workflow Optimizer using ontology-driven requirement parsing and AgentBank validation, preventing 5+ duplicate tool implementations.',
+      ),
     ],
   },
 ];
 
-export type IProfessionalExperience =
-  | {
-      variant: 'withResponsibilities';
-      company: string;
-      timeFrame: string;
-      shortSummary: string;
-      responsibilities: { text: string; iconUrl: string; url?: string }[];
-    }
-  | {
-      variant: 'simple';
-      company: string;
-      timeFrame: string;
-      shortSummary: string;
-    };
+export const projects: IProfessionalExperience[] = [
+  {
+    variant: 'withResponsibilities',
+    company: 'turnloop — Agentic Coding Harness',
+    subtitle: 'Python, Textual, vLLM, Modal, PyPI',
+    url: 'https://github.com/Pranesh-2005/turnloop',
+    responsibilities: items(
+      'Cut agent input-token usage by 20% and tool-call error rate to 0% by building an evaluation harness and running a 7-arm, 84-run ablation on agentic-harness design; disabling context compaction cost 39% more input tokens (273K vs 196K median).',
+      'Shipped to PyPI: 21,300 lines of Python, 383 tests and only 5 runtime dependencies, no vendor SDKs. Self-hosted the 744B-parameter GLM-5.2 MoE evaluation target on vLLM across 4× H200 GPUs via Modal.',
+    ),
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'CloudLens — Multi-Agent AWS Operations Platform',
+    subtitle: 'LangGraph, FastAPI, A2A, FastMCP',
+    url: 'https://github.com/Pranesh-2005/Cloudlens',
+    responsibilities: items(
+      'Built a LangGraph supervisor routing to 6 specialist agents for cost, forecasting, security and deployment across tenant AWS accounts, exposed through both an A2A protocol server and a FastMCP endpoint, with Fernet-encrypted credentials and human approval gating on every mutating action.',
+    ),
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'RagObserve — RAG Observability Platform',
+    subtitle: 'Python, FastAPI, SQLite, PyPI',
+    url: 'https://github.com/Pranesh-2005/RagObserve',
+    responsibilities: items(
+      'Cut tracing overhead 136× (379.8 ms to 2.8 ms per trace) by moving the SQLite writer to WAL journaling, making the tracer safe on an application hot path; covers 11 LLM providers with LangChain and LlamaIndex adapters, fully offline.',
+    ),
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'LLM Chatbot with Long-Term RAG Memory',
+    subtitle: 'Qwen2.5-7B, LoRA, Unsloth, Modal, GGUF',
+    url: 'https://huggingface.co/PraneshJs',
+    responsibilities: items(
+      'Fine-tuned Qwen2.5-7B-Instruct with LoRA (Unsloth) on serverless Modal A10G GPUs using 14K instruction-tuning samples engineered from 120K+ raw chat messages.',
+      'Added long-term memory via RAG retrieval over 30K+ embedded chat bursts and exported 4-bit GGUF models for local inference.',
+    ),
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'Deepfake Video Detector',
+    subtitle: 'Python, EfficientNetV2, MTCNN, Gradio',
+    url: 'https://huggingface.co/spaces/PraneshJs/fakevideodetect',
+    responsibilities: items(
+      'Earned 27 GitHub stars for an open-source system flagging AI-generated video frame-by-frame, combining MTCNN face detection with EfficientNetV2 classification; live Gradio demo on Hugging Face with a user feedback loop.',
+    ),
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'PromptGuard — Prompt-Injection Detection Model',
+    subtitle: 'Python, BERT, Transformers, PyPI',
+    url: 'https://huggingface.co/PraneshJs/PromptGuard',
+    responsibilities: items(
+      'Reached 150+ downloads on Hugging Face by training a BERT text-classification model on prompt-injection datasets to guard LLM apps against malicious inputs; also shipped as the guardix PyPI library.',
+    ),
+  },
+];
+
+export const achievements: Item[] = [
+  {
+    text: 'github-readme-stats-fast: GitHub profile stats generator with a companion GitHub Action — 270+ stars, 59 forks',
+    iconUrl: check,
+    url: 'https://github-readme-stats-fast.vercel.app',
+  },
+  {
+    text: 'PyPI packages: turnloop (agentic coding CLI), guardix (prompt-injection guard), Text-Emotion, DocTok',
+    iconUrl: check,
+    url: 'https://pypi.org/project/guardix/',
+  },
+  {
+    text: 'Built and deployed 35+ AI demos on Hugging Face spanning RAG, agents and model-internals visualizers (GPT-2, ViT, YOLO)',
+    iconUrl: check,
+    url: 'https://huggingface.co/PraneshJs',
+  },
+];
+
+export const certifications: Item[] = items(
+  'Anthropic — Introduction to Model Context Protocol; Model Context Protocol: Advanced Topics',
+  'Microsoft — Azure AI Fundamentals (AI-901)',
+  'freeCodeCamp — Machine Learning with Python',
+);
+
+export type IProfessionalExperience = {
+  variant: 'withResponsibilities';
+  company: string;
+  subtitle?: string;
+  timeFrame?: string;
+  url?: string;
+  shortSummary?: string;
+  responsibilities: Item[];
+};

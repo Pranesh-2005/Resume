@@ -15,7 +15,8 @@ interface Props {
 export const LI = styled.li<Props>`
   display: grid;
   grid-template-columns: 1rem 1fr 1rem;
-  align-items: center;
+  align-items: start;
+  line-height: 1.5;
   gap: 0.5rem;
 
   &:before {
@@ -26,7 +27,7 @@ export const LI = styled.li<Props>`
     background-image: ${({ iconUrl }) => `url(${iconUrl})`};
     background-size: contain;
     background-repeat: no-repeat;
-    margin-right: 0.25rem;
+    margin-top: 0.25em;
   }
 `;
 
@@ -39,6 +40,7 @@ export const ListHeader = styled.h3`
 `;
 
 export const ExternalLink = styled.a`
+  margin-top: 0.25em;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;

@@ -3,9 +3,13 @@ import * as Styled from './Resume.styles';
 import TextList from '../TextList/TextList';
 
 import {
+  achievements,
+  aiSkills,
+  certifications,
+  experience,
   keyTechSkills,
   otherSkills,
-  professionalExperience,
+  projects,
 } from './Resume.config';
 import {
   FiDownload,
@@ -17,7 +21,6 @@ import {
 import { SiLinkedin } from 'react-icons/si';
 import PortfolioParagraph from '../Typography/PortfolioParagraph/PortfolioParagraph';
 import ProfessionalExperience from '../ProfessionalExperience/ProfessionalExperience';
-import Link from 'next/link';
 
 /**
  *Renders resume component
@@ -31,31 +34,37 @@ const Resume = (): JSX.Element => {
         <Styled.LeftColumn>
           <Styled.ContactInfo>
             <Styled.ContactLink
-              href={'https://praneshjs.vercel.app/'}
+              href={'https://pranesh.site'}
               target="_blank"
               rel="noopener"
             >
               <FiGlobe />
-              pranesh.dev
+              pranesh.site
             </Styled.ContactLink>
 
-            <Styled.ContactLink href="mailto: praneshmadhan646@gmail.com">
+            <Styled.ContactLink href="mailto:praneshmadhan646@gmail.com">
               <FiMail />
-              hello@pranesh.dev
+              praneshmadhan646@gmail.com
             </Styled.ContactLink>
-            <p>Punjai Puliampatti, TN, India</p>
+            <p>Coimbatore, Tamil Nadu, India</p>
           </Styled.ContactInfo>
 
           <TextList
             variant={'withHeader'}
             textBulletPoints={keyTechSkills}
-            headerText={'key technical skills'}
+            headerText={'Languages & Backend'}
+          />
+
+          <TextList
+            variant={'withHeader'}
+            textBulletPoints={aiSkills}
+            headerText={'Generative AI, Agents & ML'}
           />
 
           <TextList
             variant={'withHeader'}
             textBulletPoints={otherSkills}
-            headerText={'AIML and Other skills'}
+            headerText={'Cloud & MLOps'}
           />
         </Styled.LeftColumn>
 
@@ -63,11 +72,9 @@ const Resume = (): JSX.Element => {
           {/*HEADER WITH NAME*/}
           <Styled.SummaryHeader>
             <Styled.Name>
-              <span>Pranesh</span>, B.Tech
+              <span>Pranesh S</span>, B.Tech
             </Styled.Name>
-            <Styled.Title>
-              AIML Engineer
-            </Styled.Title>
+            <Styled.Title>AI/ML Engineer · Agentic AI</Styled.Title>
 
             {/*SOCIAL MEDIA LINKS*/}
             <Styled.SocialLinksWrapper>
@@ -77,7 +84,7 @@ const Resume = (): JSX.Element => {
                 rel="noopener"
               >
                 <SiLinkedin className={'social-media-icon'} />
-                Linkedin
+                LinkedIn
               </Styled.SocialMediaLink>
               <Styled.SocialMediaLink
                 href={'https://github.com/Pranesh-2005'}
@@ -87,18 +94,28 @@ const Resume = (): JSX.Element => {
                 <FiGithub className={'social-media-icon'} />
                 GitHub
               </Styled.SocialMediaLink>
-              <Styled.SocialMediaLink href="mailto: praneshmadhan646@gmail.com">
-                <FiMail className={'social-media-icon'} />
-                Email
+              <Styled.SocialMediaLink
+                href={'https://huggingface.co/PraneshJs'}
+                target={'_blank'}
+                rel="noopener"
+              >
+                <img
+                  src="/assets/portfolio/skills/huggingface.svg"
+                  alt=""
+                  className={'social-media-icon'}
+                  width={20}
+                  height={20}
+                />
+                Hugging Face
               </Styled.SocialMediaLink>
-              <Styled.SocialMediaLink href="tel:+916374064016 ">
+              <Styled.SocialMediaLink href="tel:+916374064016">
                 <FiPhoneOutgoing className={'social-media-icon'} />
                 +91 63740 64016
               </Styled.SocialMediaLink>
 
               <Styled.SocialMediaLink
                 href={'/assets/resume.pdf'}
-                download="resume.pdf"
+                download="Pranesh_S_Resume.pdf"
               >
                 <FiDownload className={'social-media-icon'} />
                 Download CV
@@ -111,21 +128,7 @@ const Resume = (): JSX.Element => {
               <Styled.ResumeHeader>Summary</Styled.ResumeHeader>
               <PortfolioParagraph
                 margin={'0'}
-                paragraphText={`Passionate B. Tech Final year
-                student specializing in Artificial
-                Intelligence and Machine
-                Learning at Bannari Amman
-                Institute of Technology. Proficient
-                in C, Java, Python (Basics), SQL,
-                and experienced in Machine
-                Learning and CS Fundamentals.
-                Successfully completed projects
-                including a Day-to-Day
-                Automation MCP servers, AI
-                Generated Video Detection using
-                EfficientNetV2 and MTCNN, and
-                Emotion Detection in Text using
-                BERT Model`}
+                paragraphText={`AI/ML Engineer building production LLM systems in Python: agentic pipelines on MCP and AWS Bedrock AgentCore, RAG platforms, and multi-agent workflows. B.Tech in AI & ML, immediate joiner. Open-source maintainer with 100+ public repos, 270+ GitHub stars, 3 PyPI packages and 35+ deployed AI demos.`}
                 withDarkColor={true}
                 variant={'medium'}
                 withAnimatedPresence={false}
@@ -133,68 +136,48 @@ const Resume = (): JSX.Element => {
             </Styled.Summary>
           </Styled.SummaryHeader>
 
-          {/*PROJECTS*/}
-
-          <Styled.ResumeHeader>Projects</Styled.ResumeHeader>
-          <PortfolioParagraph
-            margin={'0'}
-            paragraphText={
-              'I’ve worked on a handful of projects over the past years:'
-            }
-            withDarkColor={true}
-            variant={'medium'}
-            withAnimatedPresence={false}
-          />
-
-          {professionalExperience.map((experience, id) => (
-            <ProfessionalExperience key={id} {...experience} />
+          {/*EXPERIENCE*/}
+          <Styled.ResumeHeader>Experience</Styled.ResumeHeader>
+          {experience.map((item) => (
+            <ProfessionalExperience key={item.company} {...item} />
           ))}
-          {/*PROJECTS*/}
-          <Styled.ResumeHeader>Highlighted Projects</Styled.ResumeHeader>
 
-          <Styled.Projects>
-            <p>
-              Links to some of my projects and work can be found on{' '}
-              <Link href={'https://praneshjs.vercel.app/#projects'}>
-                pranesh.dev/portfolio/projects
-              </Link>{' '}
-              and details can be provided upon request via a scheduled demo
-              call.
-            </p>
-          </Styled.Projects>
+          {/*PROJECTS*/}
+          <Styled.ResumeHeader>Projects</Styled.ResumeHeader>
+          {projects.map((item) => (
+            <ProfessionalExperience key={item.company} {...item} />
+          ))}
+
+          {/*ACHIEVEMENTS*/}
+          <Styled.ResumeHeader>Achievements &amp; Open Source</Styled.ResumeHeader>
+          <TextList variant={'simple'} textBulletPoints={achievements} />
 
           {/* EDUCATION */}
           <Styled.ResumeHeader>Education</Styled.ResumeHeader>
-
           <Styled.EducationDetails>
             <h4>
-              B.Tech
-              <span>Artificial Intelligence and Machine Learning</span>
-            </h4>
-            <Styled.University>
               Bannari Amman Institute of Technology
+              <span>2022 – Apr 2026</span>
+            </h4>
+            <Styled.University>
+              B.Tech in Artificial Intelligence and Machine Learning · CGPA
+              7.97/10
             </Styled.University>
           </Styled.EducationDetails>
 
-          {/* <Styled.EducationDetails>
-            <h4>
-              Master of Computer Engineering
-              <span>Advanced Computer Networks</span>
-            </h4>
-            <Styled.University>
-              Chernivtsi National University
-            </Styled.University>
-          </Styled.EducationDetails>
+          {/* CERTIFICATIONS */}
+          <Styled.ResumeHeader>Certifications</Styled.ResumeHeader>
+          <TextList variant={'simple'} textBulletPoints={certifications} />
 
-          <Styled.EducationDetails>
-            <h4>
-              Bachelor of Computer Engineering
-              <span>Computer Networking</span>
-            </h4>
-            <Styled.University>
-              Chernivtsi National University
-            </Styled.University>
-          </Styled.EducationDetails> */}
+          <Styled.Projects>
+            <p>
+              More projects and live demos at{' '}
+              <a href={'https://pranesh.site'} target="_blank" rel="noopener">
+                pranesh.site
+              </a>
+              .
+            </p>
+          </Styled.Projects>
         </Styled.RightColumn>
       </Styled.ResumeWrapper>
     </Styled.Container>

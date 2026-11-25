@@ -54,13 +54,13 @@ export default class MyDocument extends Document {
           <meta property="og:locale" content="en_US" />
           <meta
             name="description"
-            content="Pranesh Resume - This a personal resume website showcasing my skills and projects."
+            content="Pranesh S, AI/ML Engineer building production LLM systems: agentic pipelines on MCP and AWS Bedrock AgentCore, RAG platforms and multi-agent workflows."
           />
           <meta property="keywords" content="Pranesh, Resume, Portfolio, Pranesh Resume, Pranesh Resume Website, Resume like website, Pranesh BIT, Pranesh AIML, Pranesh Developer, Resume Style Website, Pranesh Resume Style Website" />
           <meta property="og:type" content="website" />
           <meta
             property="og:description"
-            content="Pranesh Resume - This a personal resume website showcasing my skills and projects."
+            content="Pranesh S, AI/ML Engineer building production LLM systems: agentic pipelines on MCP and AWS Bedrock AgentCore, RAG platforms and multi-agent workflows."
           />
           <meta name="google-site-verification" content="9c9WJrB6k1_0JHlUx3V8JNS7B5t4OGt8asr9IeJZhkM" />
           <link rel="canonical" href="https://praneshresume.vercel.app" />
